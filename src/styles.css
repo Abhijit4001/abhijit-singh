@@ -193,6 +193,7 @@ code {
 .hero-animate-3 { opacity: 0; animation: hero-fade-up 0.7s ease-out 0.4s forwards; }
 .hero-animate-4 { opacity: 0; animation: hero-fade-up 0.7s ease-out 0.55s forwards; }
 .hero-animate-5 { opacity: 0; animation: hero-fade-up 0.7s ease-out 0.7s forwards; }
+.hero-animate-6 { opacity: 0; animation: hero-fade-up 0.7s ease-out 0.85s forwards; }
 
 /* Scroll-reveal: add .reveal-visible via JS IntersectionObserver */
 .reveal-element {
@@ -231,3 +232,25 @@ code {
   background-image: radial-gradient(circle, rgba(255,255,255,0.12) 1px, transparent 1px);
   background-size: 28px 28px;
 }
+
+/* Profile image / right-col entrance */
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(52px) scale(0.96); }
+  to   { opacity: 1; transform: translateX(0) scale(1); }
+}
+.hero-slide-right {
+  opacity: 0;
+  animation: slide-in-right 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
+}
+
+/* Page-level fade-in for non-hero pages */
+@keyframes page-fade-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.page-enter {
+  animation: page-fade-in 0.5s ease-out both;
+}
+
+/* Slow orbit ring (decorative) */
+.animate-spin-slow { animation: spin-slow 20s linear infinite; }
